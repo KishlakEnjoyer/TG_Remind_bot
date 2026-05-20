@@ -1,0 +1,24 @@
+.env
+
+*.md
+
+# Ignore all log files
+*.log
+# Ignore all files in the logs directory
+logs/
+# Ignore all files in the temp directory
+temp/
+# Ignore all files in the build directory
+build/
+
+venv/
+__pycache__/
+*.pyc
+# Ignore all files in the dist directory
+dist/
+
+# Ignore all files in the node_modules directory
+node_modules/
+
+# Ignore all files in the coverage directory
+coverage/
